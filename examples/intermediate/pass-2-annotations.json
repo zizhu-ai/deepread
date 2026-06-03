@@ -1,0 +1,146 @@
+{
+  "chapter_annotations": [
+    {
+      "chapter_id": "ch-01",
+      "questions": [
+        {
+          "type": "open",
+          "text": "如果把“市场够大”换成“可触达且愿意付费的客户足够多”，这个机会判断会怎么变化？"
+        },
+        {
+          "type": "challenge",
+          "text": "作者默认普通创作者付费能力弱，这个判断在哪些垂直行业可能不成立？"
+        },
+        {
+          "type": "extend",
+          "text": "如果你只能服务一类已经赚钱的创作者小企业，应该用什么信号判断他们离钱足够近？"
+        }
+      ],
+      "callouts": [
+        {
+          "after_paragraph_index": 6,
+          "text": "这里的反直觉点是：增长最快的市场不一定是最好的第一批客户。收入集中意味着工具要服务头部或中腰部商业化创作者，而不是服务所有创作者。"
+        }
+      ],
+      "highlights": [],
+      "pauses": [
+        {
+          "after_paragraph_index": 4,
+          "prompt": "这个判断值得停一下：你脑中的目标用户，是“想赚钱的人”，还是“已经有现金流、愿意为增长继续付费的人”？"
+        }
+      ],
+      "visualizations": [
+        {
+          "after_paragraph_index": 6,
+          "type": "quadrant",
+          "spec": {
+            "x_label": "付费能力",
+            "y_label": "增长痛感",
+            "cells": [
+              {
+                "position": "高高",
+                "title": "优先切入",
+                "body": "已商业化的专家、课程、咨询型创作者。"
+              },
+              {
+                "position": "高低",
+                "title": "谨慎验证",
+                "body": "有钱但问题不急，销售周期可能偏长。"
+              },
+              {
+                "position": "低高",
+                "title": "容易热闹",
+                "body": "痛感强但预算弱，适合内容获客不适合高客单。"
+              },
+              {
+                "position": "低低",
+                "title": "先不服务",
+                "body": "没有预算，也没有明确增长目标。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02",
+      "questions": [
+        {
+          "type": "open",
+          "text": "如果第一年目标是收入而不是估值，为什么服务化路径反而比纯 SaaS 更理性？"
+        },
+        {
+          "type": "challenge",
+          "text": "高客单服务的瓶颈会不会让后续 SaaS 化更难，而不是更容易？"
+        },
+        {
+          "type": "extend",
+          "text": "哪些服务交付动作最适合沉淀成轻 SaaS，而哪些应该保留人工判断？"
+        }
+      ],
+      "callouts": [
+        {
+          "after_paragraph_index": 12,
+          "text": "作者隐含的商业假设是：第一年最稀缺的不是代码能力，而是可收费的具体结果。工具化应该跟在真实服务交付之后。"
+        }
+      ],
+      "highlights": [],
+      "pauses": [
+        {
+          "after_paragraph_index": 13,
+          "prompt": "不要只看这句话的“服务先行”，也要问：哪些重复流程能被工具化，否则它会变成不可扩张的咨询生意。"
+        }
+      ],
+      "visualizations": [
+        {
+          "after_paragraph_index": 11,
+          "type": "compare",
+          "spec": {
+            "dimensions": ["第一年难度", "核心约束", "适合程度"],
+            "options": [
+              {
+                "name": "纯自助 SaaS",
+                "values": ["高", "产品、增长、留存同时成立", "低"]
+              },
+              {
+                "name": "高客单服务",
+                "values": ["中", "销售和交付能力", "中"]
+              },
+              {
+                "name": "产品化服务 + 轻 SaaS",
+                "values": ["中低到中", "先卖结果再沉淀工具", "高"]
+              }
+            ]
+          }
+        },
+        {
+          "after_paragraph_index": 13,
+          "type": "diagram",
+          "spec": {
+            "steps": ["高客单服务切入", "识别重复流程", "产品化交付 SOP", "沉淀轻 SaaS"]
+          }
+        },
+        {
+          "after_paragraph_index": 15,
+          "type": "timeline",
+          "spec": {
+            "items": [
+              {
+                "date": "0-30 天",
+                "content": "找 3-5 个有收入的创作者做付费诊断。"
+              },
+              {
+                "date": "30-90 天",
+                "content": "把交付动作做成可复用的 audit 和 implementation。"
+              },
+              {
+                "date": "90-180 天",
+                "content": "把重复工作沉淀为轻量工具，服务收入带动产品验证。"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
