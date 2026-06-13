@@ -1,5 +1,16 @@
 # deepread
 
+> [!WARNING]
+> **此仓库已弃用，不再维护。** 这是 deepread 早期的便携 skill 快照。深读引擎（prompts /
+> 模板 / `render.py`）已并入主仓库 **[`zizhu-ai/deepread-web`](https://github.com/zizhu-ai/deepread-web)**
+> 的 `vendor/deepread/`，并以那里为单一事实源。产品与网站请见
+> **<https://deepread-web-production.up.railway.app>** 。
+>
+> **Deprecated — no longer maintained.** This is an early portable-skill snapshot of deepread.
+> The engine now lives in **[`zizhu-ai/deepread-web`](https://github.com/zizhu-ai/deepread-web)**
+> under `vendor/deepread/`, which is the single source of truth. Product & site:
+> **<https://deepread-web-production.up.railway.app>** .
+
 Portable AI Skill for turning long Chinese research Markdown into a polished, self-contained deep-reading HTML page with chapter TL;DRs, key-judgment callouts, pause prompts, discussion questions, structural visualizations, and takeaway judgment cards.
 
 Preview / screenshot source: open `examples/output/newsletter-creator-sample.html` after rendering the bundled sample.
